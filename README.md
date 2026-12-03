@@ -7,7 +7,7 @@ ProxyEnvToggle 是一个免安装的 Windows 小工具，用来开启和关闭�
 ## 给 Antigravity 开启代理
 
 1. 启动本地代理客户端，确认它在 `127.0.0.1:7890` 的混合端口提供 HTTP 和 SOCKS5 服务。实际端口以客户端设置为准。
-2. 从 GitHub 下载 [ProxyEnvToggle.exe](https://github.com/JunperoH/ProxyEnvToggle/raw/refs/heads/main/ProxyEnvToggle.exe) 并双击运行，点击 **开启代理**。窗口会显示变量状态和默认端口的监听情况。
+2. 从 GitHub 下载 [ProxyEnvToggle.exe](https://github.com/JunperoH/ProxyEnvToggle/releases/latest/download/ProxyEnvToggle.exe) 并双击运行，点击 **开启代理**。窗口会显示变量状态和默认端口的监听情况。
 3. 从开始菜单重新打开终端，在新终端中启动 Antigravity CLI（命令为 `agy`）。如果使用桌面版，先完全退出，再从开始菜单重新打开。已有终端、应用及其后台进程可能还保留旧变量。
 4. 用完后点击 **关闭代理**。如果已有进程仍在使用代理，退出并重新打开该进程。
 

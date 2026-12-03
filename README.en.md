@@ -7,7 +7,7 @@ ProxyEnvToggle is a portable Windows utility that turns proxy environment variab
 ## Using it with Antigravity
 
 1. Start your local proxy client and confirm that its mixed port at `127.0.0.1:7890` accepts both HTTP and SOCKS5. Check your client settings for the actual port.
-2. Download and open [ProxyEnvToggle.exe](https://github.com/JunperoH/ProxyEnvToggle/raw/refs/heads/main/ProxyEnvToggle.exe), then click **开启代理** (Enable proxy). The window shows the variable status and whether the default port is listening.
+2. Download and open [ProxyEnvToggle.exe](https://github.com/JunperoH/ProxyEnvToggle/releases/latest/download/ProxyEnvToggle.exe), then click **开启代理** (Enable proxy). The window shows the variable status and whether the default port is listening.
 3. Open a fresh terminal from the Start menu and run `agy` to launch the Antigravity CLI. For the desktop app, exit it fully and reopen it from the Start menu. Open terminals, applications, and their background processes may still have the old environment.
 4. Click **关闭代理** (Disable proxy) when finished. If a running process still uses the proxy, close and reopen it.
 
